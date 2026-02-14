@@ -1,0 +1,9 @@
+node_modules/
+.env
+reactapp/build/
+reactapp/node_modules/
+nodeapp/node_modules/
+*.log
+.DS_Store
+dist/
+.gemini/
